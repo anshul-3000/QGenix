@@ -145,8 +145,6 @@ question-generator/
 │   ├── package.json                    # Node dependencies & scripts
 │   └── tsconfig.json                   # TypeScript configuration
 ├── docs/                               # Architecture blueprints & plans
-├── QGenix_Major_Exam_Presentation.docx # Detailed Project Handout / Report
-├── QGenix_Major_Exam_Presentation.html # Interactive Widescreen Slide Deck
 ├── .gitignore                          # Git exclusions (secrets, venv, caches)
 └── README.md                           # Documentation
 ```
@@ -273,14 +271,6 @@ npm run lint         # ESLint check
 npx tsc --noEmit     # TypeScript type-check
 npm run build        # Production bundle build
 ```
-
----
-
-## Presentation & Deliverables
-
-Included directly in the repository root for examination and defense:
-- **[QGenix_Major_Exam_Presentation.docx](QGenix_Major_Exam_Presentation.docx):** Comprehensive project report and defense handout.
-- **[QGenix_Major_Exam_Presentation.html](QGenix_Major_Exam_Presentation.html):** Interactive slide deck viewable in any browser with keyboard shortcuts (`F` for fullscreen).
 
 ---
 
