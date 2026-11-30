@@ -14,7 +14,7 @@ from app.core.config import get_settings
 from app.core.logging import configure_logging
 
 configure_logging()
-logger = logging.getLogger('growguide.api')
+logger = logging.getLogger('qgenix.api')
 
 settings = get_settings()
 

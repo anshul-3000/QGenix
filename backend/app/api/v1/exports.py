@@ -37,7 +37,7 @@ async def export_questions(session_id: str, payload: ExportOptions | None = None
     }
     return JSONResponse(
         content=content,
-        headers={'Content-Disposition': f'attachment; filename="growguide-{session_id}.json"'},
+        headers={'Content-Disposition': f'attachment; filename="qgenix-{session_id}.json"'},
     )
 
 
@@ -91,7 +91,7 @@ async def export_questions_pdf(session_id: str, payload: ExportOptions | None = 
     title_style.alignment = TA_CENTER
     body_style = styles['BodyText']
     heading_style = styles['Heading2']
-    story = [_paragraph('GrowGuide AI Question Bank', title_style), Spacer(1, 0.15 * inch)]
+    story = [_paragraph('QGenix Question Bank', title_style), Spacer(1, 0.15 * inch)]
     latest_generation = next(reversed(session.generations.values()), {}) if session.generations else {}
     story.extend([
         _paragraph(f"Subject: {latest_generation.get('subject', 'General')}", body_style),
@@ -141,5 +141,5 @@ async def export_questions_pdf(session_id: str, payload: ExportOptions | None = 
     return StreamingResponse(
         output,
         media_type='application/pdf',
-        headers={'Content-Disposition': f'attachment; filename="growguide-{session_id}.pdf"'},
+        headers={'Content-Disposition': f'attachment; filename="qgenix-{session_id}.pdf"'},
     )

@@ -6,7 +6,7 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
 class Settings(BaseSettings):
-    app_name: str = 'GrowGuide AI'
+    app_name: str = 'QGenix'
     backend_host: str = '0.0.0.0'
     backend_port: int = 8000
     front_end_origin: str = Field(
