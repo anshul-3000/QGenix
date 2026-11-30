@@ -271,9 +271,3 @@ npm run lint         # ESLint check
 npx tsc --noEmit     # TypeScript type-check
 npm run build        # Production bundle build
 ```
-
----
-
-## License
-
-This project is licensed under the [MIT License](LICENSE).
